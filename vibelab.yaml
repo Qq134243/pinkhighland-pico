@@ -1,0 +1,48 @@
+app:
+  id: "7711987860446019584"
+  name: PinkHighland
+  slogan: "走进一座英式庄园，360° 漫游六处厅室，把古董拿在手里细看"
+  description: |-
+    【PICO Space Program 参赛作品】戴上头显，走进一座照英国乔治—摄政—维多利亚时期大宅做的空间藏馆。先在身边摆开几扇窗口细看藏品，再一步走进全沉浸的庄园，在六处厅室里漫游。
+
+    **核心体验**
+    - **多窗口藏馆**：大厅邀请函、藏馆手册、AI 管家、纪念卡排在身边；33 件藏品按楼层翻看图文。
+    - **拿在手里看**：17 件带「3D」标记的器物会出现在大厅窗口正中，拖动转一圈、双手缩放、一键复位。
+    - **全景庄园**：前院、大厅、螺旋楼梯厅、长廊画廊、书房与制表室、地下工坊，共 31 处可以走到的 360° 站点；书房的胡桃木展台上陈列着 9 件写实级 3D 古董，点一件就在上方展开介绍牌；每层有一支从房间一角传来的弦乐。
+    - **AI 管家**：问一件藏品是什么、怎么看、在哪一层，它只按馆方资料回答，还能一键带你去那一层。
+    - **纪念卡**：为最喜欢的一件写一句观展手记，存进头显相册。
+
+    **怎么用**
+    点「走进庄园」从前院大门外开始；地上的金色光圈和悬浮金菱形就是路，转身、换厅室、开关音乐、离开庄园都在面前的导览板上。
+
+    **适合**
+    足不出户逛一座庄园博物馆，近距离端详古董细节；也适合文化遗产与设计爱好者慢慢看。
+  tags:
+    - 教育学习
+  category: application
+  icon: assets/icon.jpg
+  landscape: assets/landscape.jpg
+  detail_images:
+    - assets/detail-1.jpg
+    - assets/detail-2.jpg
+    - assets/detail-3.jpg
+    - assets/detail-4.jpg
+    - assets/detail-5.jpg
+  videos:
+    - file: assets/demo.mp4
+      cover: assets/demo-cover.jpg
+version:
+  name: V1.1
+  notes: |-
+    新增：走进庄园从前院大门外开始，导览板固定在面前略低处，一眼可见、随手可点。
+    改进：「拿在手里看」工具栏换成图标按钮，与 3D 展示区分开，拖动旋转与一键复位更跟手。
+    修复：快速切换藏品时模型叠在一起；藏品倾斜后自转摇晃、复位无效；藏馆手册切换筛选后列表不回到顶部。
+build:
+  repo_url: https://github.com/Qq134243/pinkhighland-pico
+  repo_visibility: public
+  tech_stack: android_spatial
+  ai_tool: Claude Code
+  ai_model: Claude Opus 5.5
+  features:
+    - none
+  teammates: []

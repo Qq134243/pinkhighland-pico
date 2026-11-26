@@ -1,0 +1,4 @@
+[
+  {"id":"X-A01","kind":"text","prompt":"A museum-grade 15th-century Gothic armet knight helmet displayed alone, photorealistic AAA game hero asset. Hand-forged polished steel with fine hammer marks, subtle age patina and faint rust in the seams, brass rivets, articulated visor with narrow eye slits and breathing holes, fluted ridges along the skull, a short crimson plume holder at the crown. Physically based materials: brushed and polished metal, aged brass. Accurate historical proportions, crisp silhouette, intricate engraved filigree along the edges.","negative":"cartoon, stylized, low poly, toy, plastic, base, stand, mannequin, text, watermark"},
+  {"id":"work-amethyst-opener","kind":"image","image":"$MANOR_WEB/tools/lux3d/inputs/amethyst-opener.jpg"}
+]

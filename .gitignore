@@ -1,0 +1,57 @@
+# Gradle files
+.gradle/
+build/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Log/OS Files
+*.log
+.DS_Store
+
+# Android Studio generated files and folders
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+output.json
+
+# IntelliJ
+*.iml
+.idea/
+misc.xml
+deploymentTargetDropDown.xml
+render.experimental.xml
+
+# Keystore files
+*.jks
+*.keystore
+
+# Google Services (e.g. APIs or Firebase)
+google-services.json
+
+# Android Profiling
+*.hprof
+.secrets/
+
+# 本地生成的中间文件（原始 Tripo 高模、预览渲染、测试截图）
+tools/tripo-out/
+tools/pano-out/
+tools/pano-preview/
+tools/walk-preview/
+tools/shots/
+build.log
+
+# 本机工具链 / AI 助手配置（不属于作品源码）
+.kotlin/
+.pico/
+.pico-env.json
+.claude/
+CLAUDE.md
+PICO-SPATIAL-AGENTIC-TOOLS.AGENTS.md
+# 截图原图（海报、详情页成品另存为 jpg 保留）
+tools/materials/*.png
+.vibelab/
+
+# VibeLab 发布素材（本地上传用，不进仓库）
+/assets/

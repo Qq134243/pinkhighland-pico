@@ -1,0 +1,405 @@
+[
+  {
+    "id": "yard",
+    "zone": "yard",
+    "name": "前院",
+    "en": "Forecourt",
+    "pos": [
+      -1.5,
+      0,
+      21
+    ],
+    "yaw": 0.05,
+    "main": true
+  },
+  {
+    "id": "yard-1",
+    "zone": "yard",
+    "name": "前院",
+    "en": "Forecourt",
+    "pos": [
+      18,
+      0,
+      2.5
+    ],
+    "yaw": 2.2187,
+    "main": false
+  },
+  {
+    "id": "yard-2",
+    "zone": "yard",
+    "name": "前院",
+    "en": "Forecourt",
+    "pos": [
+      -18,
+      0,
+      2
+    ],
+    "yaw": -2.1947,
+    "main": false
+  },
+  {
+    "id": "f1",
+    "zone": "f1",
+    "name": "一楼 · 大厅",
+    "en": "Great Hall",
+    "pos": [
+      6,
+      0.9,
+      -8
+    ],
+    "yaw": -0.5,
+    "main": true
+  },
+  {
+    "id": "f1-1",
+    "zone": "f1",
+    "name": "一楼 · 大厅",
+    "en": "Great Hall",
+    "pos": [
+      -19.9,
+      0.9,
+      -2.5999999999999996
+    ],
+    "yaw": -1.2165,
+    "main": false
+  },
+  {
+    "id": "f1-2",
+    "zone": "f1",
+    "name": "一楼 · 大厅",
+    "en": "Great Hall",
+    "pos": [
+      -8.899999999999999,
+      0.9,
+      -14.6
+    ],
+    "yaw": -2.6428,
+    "main": false
+  },
+  {
+    "id": "f1-3",
+    "zone": "f1",
+    "name": "一楼 · 大厅",
+    "en": "Great Hall",
+    "pos": [
+      -5.899999999999999,
+      0.9,
+      -2.0999999999999996
+    ],
+    "yaw": -0.1006,
+    "main": false
+  },
+  {
+    "id": "f1-4",
+    "zone": "f1",
+    "name": "一楼 · 大厅",
+    "en": "Great Hall",
+    "pos": [
+      -19.4,
+      0.9,
+      -13.6
+    ],
+    "yaw": -1.949,
+    "main": false
+  },
+  {
+    "id": "f1-5",
+    "zone": "f1",
+    "name": "一楼 · 大厅",
+    "en": "Great Hall",
+    "pos": [
+      -0.3999999999999986,
+      0.9,
+      -14.1
+    ],
+    "yaw": 2.4644,
+    "main": false
+  },
+  {
+    "id": "f1-6",
+    "zone": "f1",
+    "name": "一楼 · 大厅",
+    "en": "Great Hall",
+    "pos": [
+      -12.899999999999999,
+      0.9,
+      -7.1
+    ],
+    "yaw": -1.4529,
+    "main": false
+  },
+  {
+    "id": "stair",
+    "zone": "stair",
+    "name": "螺旋楼梯厅",
+    "en": "Stair Hall",
+    "pos": [
+      16,
+      0.9,
+      -1.8
+    ],
+    "yaw": 0.2,
+    "main": true
+  },
+  {
+    "id": "stair-1",
+    "zone": "stair",
+    "name": "螺旋楼梯厅",
+    "en": "Stair Hall",
+    "pos": [
+      22.2,
+      0.9,
+      -11.7
+    ],
+    "yaw": 2.461,
+    "main": false
+  },
+  {
+    "id": "stair-2",
+    "zone": "stair",
+    "name": "螺旋楼梯厅",
+    "en": "Stair Hall",
+    "pos": [
+      13.2,
+      0.9,
+      -10.7
+    ],
+    "yaw": -2.5093,
+    "main": false
+  },
+  {
+    "id": "f2",
+    "zone": "f2",
+    "name": "二楼 · 长廊画廊",
+    "en": "Long Gallery",
+    "pos": [
+      9.6,
+      7.5,
+      -4.2
+    ],
+    "yaw": 1.5708,
+    "main": true
+  },
+  {
+    "id": "f2-1",
+    "zone": "f2",
+    "name": "二楼 · 长廊画廊",
+    "en": "Long Gallery",
+    "pos": [
+      -19.9,
+      7.5,
+      -13.1
+    ],
+    "yaw": -1.8709,
+    "main": false
+  },
+  {
+    "id": "f2-2",
+    "zone": "f2",
+    "name": "二楼 · 长廊画廊",
+    "en": "Long Gallery",
+    "pos": [
+      -3.3999999999999986,
+      7.5,
+      -14.6
+    ],
+    "yaw": 3.0291,
+    "main": false
+  },
+  {
+    "id": "f2-3",
+    "zone": "f2",
+    "name": "二楼 · 长廊画廊",
+    "en": "Long Gallery",
+    "pos": [
+      -10.399999999999999,
+      7.5,
+      -2.0999999999999996
+    ],
+    "yaw": -0.7984,
+    "main": false
+  },
+  {
+    "id": "f2-4",
+    "zone": "f2",
+    "name": "二楼 · 长廊画廊",
+    "en": "Long Gallery",
+    "pos": [
+      7.600000000000001,
+      7.5,
+      -14.6
+    ],
+    "yaw": 2.0694,
+    "main": false
+  },
+  {
+    "id": "f2-5",
+    "zone": "f2",
+    "name": "二楼 · 长廊画廊",
+    "en": "Long Gallery",
+    "pos": [
+      -0.3999999999999986,
+      7.5,
+      -3.0999999999999996
+    ],
+    "yaw": 0.6287,
+    "main": false
+  },
+  {
+    "id": "f3",
+    "zone": "f3",
+    "name": "三楼 · 书房与制表室",
+    "en": "Library & Workshop",
+    "pos": [
+      9.8,
+      14.1,
+      -4.6
+    ],
+    "yaw": 1.5708,
+    "main": true
+  },
+  {
+    "id": "f3-1",
+    "zone": "f3",
+    "name": "三楼 · 书房与制表室",
+    "en": "Library & Workshop",
+    "pos": [
+      -19.9,
+      14.1,
+      -12.6
+    ],
+    "yaw": -1.8853,
+    "main": false
+  },
+  {
+    "id": "f3-2",
+    "zone": "f3",
+    "name": "三楼 · 书房与制表室",
+    "en": "Library & Workshop",
+    "pos": [
+      -6.899999999999999,
+      14.1,
+      -1.5999999999999996
+    ],
+    "yaw": -0.4313,
+    "main": false
+  },
+  {
+    "id": "f3-3",
+    "zone": "f3",
+    "name": "三楼 · 书房与制表室",
+    "en": "Library & Workshop",
+    "pos": [
+      -0.3999999999999986,
+      14.1,
+      -13.6
+    ],
+    "yaw": 2.5864,
+    "main": false
+  },
+  {
+    "id": "f3-4",
+    "zone": "f3",
+    "name": "三楼 · 书房与制表室",
+    "en": "Library & Workshop",
+    "pos": [
+      -18.4,
+      14.1,
+      -1.5999999999999996
+    ],
+    "yaw": -1.1779,
+    "main": false
+  },
+  {
+    "id": "f3-5",
+    "zone": "f3",
+    "name": "三楼 · 书房与制表室",
+    "en": "Library & Workshop",
+    "pos": [
+      9.600000000000001,
+      14.1,
+      -14.6
+    ],
+    "yaw": 2.0469,
+    "main": false
+  },
+  {
+    "id": "f3-6",
+    "zone": "f3",
+    "name": "三楼 · 书房与制表室",
+    "en": "Library & Workshop",
+    "pos": [
+      -9.899999999999999,
+      14.1,
+      -11.1
+    ],
+    "yaw": -2.1347,
+    "main": false
+  },
+  {
+    "id": "b1",
+    "zone": "b1",
+    "name": "地下室 · 工坊",
+    "en": "Workshop",
+    "pos": [
+      10.2,
+      -5.1,
+      -12.8
+    ],
+    "yaw": 1.45,
+    "main": true
+  },
+  {
+    "id": "b1-1",
+    "zone": "b1",
+    "name": "地下室 · 工坊",
+    "en": "Workshop",
+    "pos": [
+      -20.4,
+      -5.1,
+      -2.5999999999999996
+    ],
+    "yaw": -1.2389,
+    "main": false
+  },
+  {
+    "id": "b1-2",
+    "zone": "b1",
+    "name": "地下室 · 工坊",
+    "en": "Workshop",
+    "pos": [
+      -7.399999999999999,
+      -5.1,
+      -14.6
+    ],
+    "yaw": -2.6565,
+    "main": false
+  },
+  {
+    "id": "b1-3",
+    "zone": "b1",
+    "name": "地下室 · 工坊",
+    "en": "Workshop",
+    "pos": [
+      -1.3999999999999986,
+      -5.1,
+      -1.5999999999999996
+    ],
+    "yaw": 0.3794,
+    "main": false
+  },
+  {
+    "id": "b1-4",
+    "zone": "b1",
+    "name": "地下室 · 工坊",
+    "en": "Workshop",
+    "pos": [
+      -18.9,
+      -5.1,
+      -13.6
+    ],
+    "yaw": -1.9174,
+    "main": false
+  }
+]

@@ -1,0 +1,8 @@
+[
+  {"id":"yard","name":"前院","en":"Forecourt","pos":[-1.5,0,21],"yaw":0.05},
+  {"id":"f1","name":"一楼 · 大厅","en":"Great Hall","pos":[6,0.9,-8],"yaw":-0.5},
+  {"id":"stair","name":"螺旋楼梯厅","en":"Stair Hall","pos":[16,0.9,-1.8],"yaw":0.2},
+  {"id":"f2","name":"二楼 · 长廊画廊","en":"Long Gallery","pos":[9.6,7.5,-4.2],"yaw":1.5707963},
+  {"id":"f3","name":"三楼 · 书房与制表室","en":"Library & Workshop","pos":[9.8,14.1,-4.6],"yaw":1.5707963},
+  {"id":"b1","name":"地下室 · 工坊","en":"Workshop","pos":[10.2,-5.1,-12.8],"yaw":1.45}
+]
